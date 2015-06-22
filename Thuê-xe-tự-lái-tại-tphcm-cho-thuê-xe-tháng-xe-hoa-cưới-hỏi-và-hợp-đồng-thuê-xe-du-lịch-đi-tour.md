@@ -49,7 +49,7 @@ Với mục tiêu : "hiện đại – chuyên nghiệp – chất lượng hàn
 Với phương châm chất lượng và uy tín đặt lên hàng đầu chúng tôi luôn nổ lực hết mình trong công việc. khi cần thuê xe tự lái tại quận 6 tp Hồ Chí Minh hãy đến với công ty chúng tôi. rất vui khi được đón tiếp quý khách và khi cần thông tin du lịch tại miền trung thì quý khách có thể bấm số hotline 094 201 8497 để được tư vấn cụ thể.
 Giá thuê xe tháng tại tphcm
 
-## Giá thuê xe tháng
+## Giá [thue xe tháng](http://www.chothuexetulai.net.vn/cho-thue-xe-theo-thang)
 ﻿XE chi tiết xe màu năm sx kiểu số giá/tháng 
 05 chỗ deawoo lacetti trắng/ghi hồng 2011 tự động 23.000.000 
 toyota camry bạc/Đen 2008-2015 tự động 32.000.000 
