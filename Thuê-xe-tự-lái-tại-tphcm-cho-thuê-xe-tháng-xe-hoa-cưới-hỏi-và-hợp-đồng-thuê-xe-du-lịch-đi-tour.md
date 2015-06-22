@@ -14,7 +14,7 @@ Chúng tôi cho thuê xe du lịch với các dòng xe đời mới nhất hiệ
 với đội xe du lịch đời mới 4 chỗ đến 45 chỗ, chúng tôi là đơn vị cho thuê xe tốt nhất với giá cả phải chăng. Hiện nay chúng tôi có các dòng xe đời mới chất lượng cao chuyên phục vụ chạy tour tuyến và cho thuê phục vụ dự án và các cá nhân ở các tỉnh.
 - Vận chuyển khách đi tour cho các công ty lữ hành.
 - Vận chuyển khách cho các sự kiện, hội nghị, hội thảo.
-
+![cho thue xe tu lai](http://www.chothuexetulai.net.vn/_/rsrc/1429539420349/bang-gia-cho-thue-xe-ngay/cho-thue-xe-16-cho.jpg)
 **Thuê xe tự lái tphcm** xe từ 4, 7, 16, 29, 35, 45 chỗ tại công ty Thuê xe ô tô Thủy Tiên
 Thuê xe 4 chỗ tự lái: Honda civic, Toyota Camry ..
 Thuê xe 7 chỗ tự lái: Toyota Fortuner, Toyota Innova ..
