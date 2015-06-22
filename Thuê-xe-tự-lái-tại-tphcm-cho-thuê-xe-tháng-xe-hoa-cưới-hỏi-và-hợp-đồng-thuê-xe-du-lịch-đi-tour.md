@@ -15,8 +15,9 @@ với đội xe du lịch đời mới 4 chỗ đến 45 chỗ, chúng tôi là 
 - Vận chuyển khách đi tour cho các công ty lữ hành.
 - Vận chuyển khách cho các sự kiện, hội nghị, hội thảo.
 ![cho thue xe tu lai](http://www.chothuexetulai.net.vn/_/rsrc/1429539420349/bang-gia-cho-thue-xe-ngay/cho-thue-xe-16-cho.jpg)
+
 **Thuê xe tự lái tphcm** xe từ 4, 7, 16, 29, 35, 45 chỗ tại công ty Thuê xe ô tô Thủy Tiên
-Thuê xe 4 chỗ tự lái: Honda civic, Toyota Camry ..
+Thuê xe 4 chỗ tự lái có : Honda civic, Toyota Camry ..
 Thuê xe 7 chỗ tự lái: Toyota Fortuner, Toyota Innova ..
 Thuê xe 16 chỗ: Toyota Hiace, Mercedes Sprinter...
 Thuê xe 29 chỗ: Hyundai County
